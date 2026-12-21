@@ -867,6 +867,7 @@
 }
 
 .tool-cta-desc {
+  word-break: auto-phrase;
   font-size: 0.85rem;
   opacity: 0.94;
   line-height: 1.3;
