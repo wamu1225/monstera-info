@@ -67,7 +67,7 @@ export const sections: Section[] = [
 | 品種 | 葉のサイズ・形 | 節間（葉と葉の間隔） | 樹形・生長速度 | 向く環境 |
 |---|---|---|---|---|
 | **デリシオーサ** | 大型（直径50cm超もあり）、ほぼ円形で穴も多い | 短く詰まる | がっしり・自立しやすい・成長は緩やか | 床置きシンボル株 |
-| **ボルシギアナ** | やや小型（最大31cm程度）、楕円形 | 長く伸びる | つる性が強く支柱必須・成長が早い | 上方向に仕立てたいとき |
+| **ボルシギアナ** | やや小型、楕円形 | 長く伸びる | つる性が強く支柱必須・成長が早い | 上方向に仕立てたいとき |
 | **アダンソニー（マドカズラ）** | 縁の切れ込みはなく、葉身内に窓（穴）が並ぶ | 中〜長 | つるを伸ばす | ハンギング・支柱仕立て |
 | **ヒメモンステラ** | コンパクト、切れ込みは遅れて出る | 長め | 細い茎を伸ばす、低光量にも耐える | 卓上・狭いスペース |
 
@@ -98,7 +98,7 @@ export const sections: Section[] = [
 - 家庭で出会う主要品種はデリシオーサ・ボルシギアナ・アダンソニー・ヒメモンステラ
 - 斑入り品種は美しいが管理難度が上がる
 `,
-    updatedAt: '2026-05-21',
+    updatedAt: '2026-12-25',
     references: [
       { label: 'Monstera deliciosa Liebm.（学名・分類・自生域）', publisher: 'Plants of the World Online, Royal Botanic Gardens, Kew', url: 'https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87478-1' },
       { label: 'Monstera deliciosa（科・原産地・特徴）', publisher: 'North Carolina Extension Gardener Plant Toolbox, NC State University', url: 'https://plants.ces.ncsu.edu/plants/monstera-deliciosa/' },
@@ -284,7 +284,7 @@ export const sections: Section[] = [
 
 | 支柱 | 特徴 | 注意点 |
 |---|---|---|
-| **ヘゴ棒** | 天然繊維、気根が引っかかりやすい | 保水性が低く、霧吹きで湿らせる必要 |
+| **ヘゴ棒** | 天然繊維、気根が引っかかりやすい | 保水性は水苔ほど高くなく、霧吹きで湿らせる必要 |
 | **水苔ポール** | 保水性が高く、気根が水苔内に伸びる | 水苔の乾燥・カビを定期確認 |
 | **網状ポール** | 内部に水苔等を充填、気根が網目から侵入 | 気根が肥大して網目に絞られたら網をカット |
 
@@ -340,7 +340,7 @@ export const sections: Section[] = [
 - 増やすときは節と気根を含む茎を選び、温度と湿度を確保する
 - 発根しない・腐るときは「節・温度・清潔さ」の3点を見直す
 `,
-    updatedAt: '2026-05-21',
+    updatedAt: '2026-12-25',
     references: [
       { label: 'How to grow Swiss cheese plants（剪定は春・茎挿しで春〜晩夏に増やす）', publisher: 'Royal Horticultural Society（英国王立園芸協会）', url: 'https://www.rhs.org.uk/plants/swiss-cheese-plants/how-to-grow-swiss-cheese-plants' },
     ],

@@ -33,7 +33,7 @@ export const varieties: Record<VarietyId, Variety> = {
     emoji: '🌱',
     summary: 'デリシオーサより小型でつる性が強い系統。支柱仕立てや上方向の生長に向く。',
     traits: [
-      '葉はやや小型（最大 31cm 程度）、楕円形',
+      '葉はやや小型、楕円形',
       '節と節の間が長く、葉同士の間隔が広く伸びる',
       '生長が早く、つる性が強い（自重で這うことも）',
       '葉柄のフリルは基本的に平滑（極大株でわずかに皺）',
@@ -59,7 +59,7 @@ export const varieties: Record<VarietyId, Variety> = {
   minima: {
     id: 'minima',
     name: 'ヒメモンステラ',
-    scientificName: 'Monstera minima / Rhaphidophora tetrasperma 等',
+    scientificName: 'Rhaphidophora tetrasperma 等（流通名）',
     emoji: '🌿',
     summary: 'コンパクトで管理しやすい小型品種。狭い室内や卓上、ハンギング向け。',
     traits: [
@@ -69,7 +69,7 @@ export const varieties: Record<VarietyId, Variety> = {
       '低光量にも比較的耐え、卓上インテリアに向く',
       'フリルは存在しない',
     ],
-    notes: '植物学的にはラフィドフォラ属（別属）に分類されることもあるが、市場では「ヒメモンステラ」として流通。',
+    notes: 'よく流通しているのは別属のラフィドフォラ・テトラスペルマで、市場では「ヒメモンステラ」と呼ばれる。',
   },
   compacta: {
     id: 'compacta',
